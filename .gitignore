@@ -1,0 +1,67 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# MemoryCaptures can get excessive in size
+[Mm]emory[Cc]aptures/
+
+# Asset meta data should only be ignored when reading the source
+# .meta files are important to Unity - do NOT ignore them
+# *.meta
+
+# Unity3D generated meta files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity3D generated file on crash reports
+sysinfo.txt
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Crashlytics generated file
+crashlytics-build.properties
+
+# Packed Addressables
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/**/[Bb]uildArtifacts/
+
+# Temporary auto-generated Android Assets
+/[Aa]ssets/[Pp]lugins/[Aa]ndroid/[Ll]auncher[Mm]anifest.xml
+/[Aa]ssets/[Pp]lugins/[Aa]ndroid/[Uu]nity[Ll]ibrary[Mm]anifest.xml
+/[Aa]ssets/[Pp]lugins/[Aa]ndroid/[Gg]radle[Tt]emplates/
+
+# VS / Rider
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
